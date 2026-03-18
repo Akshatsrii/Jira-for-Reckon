@@ -129,7 +129,7 @@ python -m uvicorn main:app --reload
 ## 🌐 Access
 
 👉 http://localhost:8000
-
+APi is onload
 ---
 
 ## 🧠 How It Works
